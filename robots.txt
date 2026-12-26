@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://communities.universalgaming.us/sitemap.xml
